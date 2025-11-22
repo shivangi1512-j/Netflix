@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            background-color: black;
+            color: white;
+        }
+
+        .box {
+            width: 50%;
+            background-color: black;
+            height: 100px;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 44em;
+            opacity: 0.5;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .navbar {
+            display: flex;
+        }
+
+        .navbar-image img {
+            position: absolute;
+            width: 10%;
+            top: 5%;
+            margin-left: 10em;
+        }
+
+        .lang-box {
+            align-items: center;
+            background: black;
+            width: 8%;
+            height: 2.5em;
+            border-radius: 6px;
+            border: 1px solid #333;
+            color: white;
+            font-family: Arial, sans-serif;
+            position: absolute;
+            top: 4.5%;
+            margin-left: 70.5em;
+        }
+
+        i {
+            margin-top: 0.7em;
+            margin-left: 0.7em;
+        }
+
+        .lang-box select {
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .lang-box select option {
+            color: black;
+        }
+
+        .navbar-btn button {
+            width: 7em;
+            height: 2.5em;
+            background-color: transparent;
+            color: white;
+            border: 1px solid white;
+            border-radius: 4px;
+        }
+
+        .nav-btn {
+            position: absolute;
+            top: 5%;
+            margin-left: 79em;
+        }
+
+        .nav-btn button {
+            width: 5em;
+            height: 2.5em;
+            background-color: red;
+            color: white;
+            border: 1px solid red;
+            border-radius: 4px;
+        }
+
+        .nav-btn button:hover {
+            background-color: rgb(252, 48, 48);
+        }
+
+        .heading-contact {
+            position: absolute;
+            top: 30%;
+            font-size: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin-left: 17em;
+        }
+
+        .price {
+            position: absolute;
+            top: 56%;
+            font-size: 25.5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 23em;
+        }
+
+        .text-container p {
+            position: absolute;
+            top: 64%;
+            font-size: 20px;
+            margin-left: 24.5em;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .input-conatct input {
+            width: 26.5%;
+            height: 4.5em;
+            background-color: transparent;
+            position: absolute;
+            top: 70%;
+            border: 1px solid white;
+            margin-left: 34em;
+            border-radius: 4px;
+        }
+
+        .input-conatct ::placeholder {
+            color: white;
+            padding-left: 10px;
+            font-size: 17px;
+        }
+
+        .button-container {
+            position: absolute;
+            top: 70%;
+            margin-left: 55em;
+        }
+
+
+        .button-container button {
+            font-size: 28px;
+            background-color: red;
+            color: white;
+            width: 8em;
+            height: 2.2em;
+            border: 1px solid red;
+            border-radius: 4px;
+        }
+
+        .button-container img {
+            position: absolute;
+            width: 15%;
+        }
+
+        .button-container button:hover {
+            background-color: rgb(252, 48, 48);
+        }
+
+        .main-heading {
+            margin-top: 3em;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left: 10em;
+        }
+
+        .flex-image {
+            display: flex;
+            gap: 55px;
+            justify-content: center;
+            margin-top: 2em;
+        }
+
+        .flex-image img {
+            width: 12%;
+            height: 15em;
+            border-radius: 4px;
+        }
+
+        .flex-image img:hover {
+            transform: scale(1.1);
+            transition-duration: 0.7s;
+        }
+
+        .numbers {
+            display: flex;
+            position: absolute;
+            top: 130%;
+        }
+
+        .flex-container {
+            display: flex;
+            margin-left: 10em;
+            gap: 20px;
+        }
+
+        .color-container {
+            background: linear-gradient(to bottom right, #2c005d, #0a0a2e, rgb(73, 46, 46));
+            width: 19em;
+            height: 16em;
+            margin-top: 1.5em;
+            border-radius: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .color-container h2 {
+            font-size: 25px;
+            padding-top: 1em;
+            margin-left: 0.5em;
+        }
+
+        .color-container p {
+            font-size: 17px;
+            padding-top: 1em;
+            margin-left: 0.5em;
+
+        }
+
+        .color-container img {
+            width: 30%;
+            margin-left: 14em;
+            margin-top: 2.5em;
+        }
+
+
+        .main {
+            width: 84%;
+            height: 4em;
+            background-color: #2d2b2b;
+            margin-top: 0.7em;
+            margin-left: 10em;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main p {
+            color: white;
+            font-size: 25px;
+            padding-top: 0.7em;
+            padding-left: 1em;
+        }
+
+        .main img {
+            width: 3.5%;
+            margin-left: 74em;
+            margin-top: -30em;
+        }
+
+        .text-container1 p {
+            font-size: 20px;
+            margin-left: 24.5em;
+            margin-top: 2em;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+
+        .input-conatct1 input {
+            width: 41.5%;
+            height: 4.5em;
+            background-color: transparent;
+            border: 1px solid white;
+            margin-left: 32em;
+            border-radius: 5px;
+            position: absolute;
+            margin-top: 3em;
+        }
+
+        .input-conatct1 ::placeholder {
+            color: white;
+            padding-left: 10px;
+            font-size: 17px;
+        }
+
+        .button-container1 {
+            margin-left: 67em;
+            position: relative;
+            margin-top: 2.5em;
+        }
+
+
+        .button-container1 button {
+            font-size: 28px;
+            background-color: red;
+            color: white;
+            width: 8em;
+            height: 2.2em;
+            border: 1px solid red;
+            border-radius: 4px;
+            position: absolute;
+        }
+
+        .button-container1 img {
+            width: 15%;
+        }
+
+        .button-container1 button:hover {
+            background-color: rgb(252, 48, 48);
+        }
+
+        .footer-contact {
+            padding-top: 8em;
+            margin-left: 9em;
+            font-size: 18px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(255, 255, 255, 0.7);
+        }
+
+        .footer-flex-container a {
+            color: rgb(255, 255, 255, 0.7);
+            display: flex;
+            line-height: 2em;
+        }
+
+        .footer-flex-container {
+            margin-top: 3em;
+            margin-left: 10em;
+        }
+
+        .links a {
+            color: rgb(255, 255, 255, 0.7);
+            display: flex;
+            line-height: 2em;
+        }
+
+        .links {
+            margin-top: 3em;
+            margin-left: 10em;
+        }
+
+        .lang-box1 {
+            align-items: center;
+            background: black;
+            width: 8%;
+            height: 2.5em;
+            border-radius: 6px;
+            border: 1px solid #333;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin-top: 3em;
+            margin-left: 10em;
+        }
+
+        i {
+            margin-top: 0.7em;
+            margin-left: 0.7em;
+        }
+
+        .lang-box1 select {
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .lang-box1 select option {
+            color: black;
+        }
+
+        .footer-text {
+            margin-left: 10em;
+            margin-top: 2.8em;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .last-container {
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 10em;
+            margin-top: 3em;
+            color: rgb(255, 255, 255, 0.7);
+           padding-bottom: 7em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="img-container">
+        <img
+            src="https://analyticsindiamag.com/wp-content/uploads/2019/05/apps.55787.9007199266246365.687a10a8-4c4a-4a47-8ec5-a95f70d8852d.jpg" />
+    </div>
+
+    <nav>
+        <div class="navbar">
+            <div class="navbar-image">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/2560px-Netflix_2015_logo.svg.png" />
+            </div>
+
+            <div class="lang-box">
+                <i class="fa-solid fa-language"></i>
+                <select>
+                    <option>English</option>
+                    <option>Hindi</option>
+                </select>
+            </div>
+
+            <div class="nav-btn">
+                <button><b>Sign In</b></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="heading-contact">
+        <h1>Unlimited movies, <br>shows, and more</h1>
+    </div>
+
+    <div class="price">
+        <span>Starts at ₹149. Cancel at any time.</span>
+    </div>
+
+    <div class="text-container">
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    </div>
+
+    <div class="input-conatct">
+        <input type="text" placeholder="Email Address" />
+    </div>
+
+    <div class="button-container">
+        <button>Get Started <img src="arrow-right.svg" /></button>
+
+    </div>
+
+    <div class="main-heading">
+        <h1>Trending Now</h1>
+    </div>
+
+    <div class="flex-image">
+        <img src="https://www.acmodasi.in/amdb/images/movie/e/d/chhaava-2025-z4hrv1.jpg" />
+        <img
+            src="https://staticimg.amarujala.com/assets/images/2025/04/01/javal-thafa_b078207bb009b533824ed459233a5274.jpeg" />
+        <img
+            src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqrW1NHW-msvwS-oxvkHG8q8FtoujNiK2TgymQS2bvNCDD1SUV" />
+        <img src="https://m.media-amazon.com/images/I/61YFWo8HP4L._AC_UF894,1000_QL80_.jpg" />
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCO2-3vf0lTEESM0UyOA44c-c9cZNcrprHIRjrZ7OikxYJHcHAWSJidG6YHdt8Ee2TQTw&usqp=CAU" />
+    </div>
+
+    <div class="numbers">
+        <div class="one-image">
+            <img src="one.png" style="width: 10em;height: 55%;margin-left: 8em;margin-top: 1.5em;" />
+        </div>
+
+        <div class="two-image">
+            <img src="two.png" style="width: 10em;height: 70%;margin-left: 4em;margin-top: 1.5em;" />
+        </div>
+
+        <div class="three-image">
+            <img src="three.png" style="width: 10em;height: 66%;margin-left: 5em;margin-top: 1.5em;" />
+        </div>
+
+        <div class="four-image">
+            <img src="four.png" style="width: 10em;height: 55%;margin-left: 5em;margin-top: 1.5em;" />
+        </div>
+
+        <div class="five-image">
+            <img src="five.png" style="width: 10.5em;height: 55%;margin-left: 4em;margin-top: 1.5em;" />
+        </div>
+    </div>
+
+    <div class="main-heading">
+        <h1>More reasons to join</h1>
+    </div>
+
+    <div class="flex-container">
+        <div class="color-container">
+            <h2>Enjoy on your TV</h2>
+            <p>Watch on smart TVs, PlayStation,<br>
+                Xbox, Chromecast, Apple TV, Blu-<br>
+                ray players and more.</p>
+            <img src="tv.png" />
+        </div>
+
+        <div class="color-container">
+            <h2>Download your shows <br>
+                to watch offline</h2>
+            <p>Save your favourites easily and<br>
+                always have something to watch.</p>
+            <img src="download.png" style="width: 4em;" />
+        </div>
+
+        <div class="color-container">
+            <h2>Watch everywhere</h2>
+            <p>Stream unlimited movies and TV <br>
+                shows on your phone, tablet, <br>
+                laptop, and TV.</p>
+            <img src="preview.png" style="padding-right: 1em;" />
+        </div>
+
+        <div class="color-container">
+            <h2>Create profiles for kids</h2>
+            <p>Send kids on adventures with their <br>
+                favourite characters in a space <br>
+                made just for them — free with your <br>membership.</p>
+            <img src="smile.png" style="width: 8em;padding-right: 2em;" />
+        </div>
+    </div>
+
+    <div class="main-heading">
+        <h1>Frequently Asked Questions</h1>
+    </div>
+
+    <div class="main">
+        <p>What is Netflix?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="main">
+        <p>How much does netflix cost?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="main">
+        <p>Where can I watch?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="main">
+        <p>How do I cancle?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="main">
+        <p>What can I watch Netflix?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="main">
+        <p>Is Netflix good for Kids?</p>
+        <img src="plus.svg" />
+    </div>
+
+    <div class="text-container1">
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    </div>
+
+    <div class="input-conatct1">
+        <input type="text" placeholder="Email Address" />
+    </div>
+
+    <div class="button-container1">
+        <button>Get Started <img src="arrow-right.svg" /></button>
+    </div>
+
+    <footer>
+        <div class="footer-contact">
+            <p>Questions? Call <a href="" style="color: rgb(255,255,255,0.7);">000-800-919-1743</a></p>
+        </div>
+
+        <div style="display: flex;">
+            <div class="footer-flex-container">
+                <a href=""> FAQ</a>
+                <a href="">Investor Relations</a>
+                <a href="">Privacy</a>
+                <a href="">Speed Test</a>
+            </div>
+
+            <div class="links">
+                <a href="">Help Center</a>
+                <a href="">Jobs </a>
+                <a href="">Cookie Preferences</a>
+                <a href="">Legal Notices</a>
+            </div>
+
+            <div class="links">
+                <a href="">Account</a>
+                <a href=""> Ways to Watch</a>
+                <a href="">corporate Information</a>
+                <a href=""> Only on Netflix</a>
+            </div>
+
+            <div class="links">
+                <a href=""> Media Center</a>
+                <a href="">Terms of Use</a>
+                <a href="">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="lang-box1">
+            <i class="fa-solid fa-language"></i>
+            <select>
+                <option>English</option>
+                <option>Hindi</option>
+            </select>
+        </div>
+
+        <div class="footer-text">
+            <span>Netflix India</span>
+        </div>
+
+        <div class="last-container">
+            <p>This page is protected by Google reCAPTCHA to ensure you're not a bot.</p>
+            <a href="#">Learn More</a>
+        </div>
+    </footer>
+</body>
+
+</html>
